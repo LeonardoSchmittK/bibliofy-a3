@@ -29,9 +29,9 @@ e para quem ela é destinada.
 
 Liste as principais tecnologias e ferramentas utilizadas no projeto. Exemplo:
 
-- Linguagem:
-- Framework:
-- Banco de dados:
+- Linguagem: Python e JavaScript
+- Framework: FastAPI e React
+- Banco de dados: PostgreSQL
 
 ## Pré-requisitos
 
